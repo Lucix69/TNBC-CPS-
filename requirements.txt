@@ -1,0 +1,26 @@
+fastapi
+uvicorn[standard]
+boto3
+aiofiles
+python-multipart
+Pillow
+numpy>=1.21.0,<2.0.0
+openslide-python  # optional; you may need to install libopenslide system lib
+tifffile
+transformers
+torch>=1.11.0        # CPU or CUDA variant - install appropriate wheel for your machine
+torchvision>=0.12.0
+openai       # example LLM client; swap if needed
+python-dotenv
+
+# CNN dependencies (for tissue segmentation and CPS++ scoring)
+tensorboard>=2.8.0
+opencv-python>=4.5.5
+albumentations>=1.1.0
+pandas>=1.3.0
+openpyxl>=3.0.9
+matplotlib>=3.5.0
+seaborn>=0.11.0
+tqdm>=4.62.0
+scikit-learn>=1.0.0
+scipy>=1.7.0
